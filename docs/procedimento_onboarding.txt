@@ -1,0 +1,64 @@
+Procedimento de Onboarding de Novos Colaboradores
+===================================================
+
+1. INTRODUÇÃO
+Este documento descreve o processo de integração de novos colaboradores, desde a contratação até a conclusão do período de experiência.
+
+2. ANTES DO PRIMEIRO DIA
+2.1. RH deve enviar e-mail de boas-vindas com:
+   - Data, horário e local de início
+   - Documentos necessários (RG, CPF, comprovante de residência, certidão de nascimento dos filhos)
+   - Código de vestimenta
+   - Contato do gestor direto
+
+2.2. TI deve preparar:
+   - Notebook configurado com softwares necessários
+   - E-mail corporativo criado
+   - Acessos aos sistemas (ERP, CRM, Jira, Confluence)
+   - Crachá de acesso
+
+2.3. Gestor deve:
+   - Definir o buddy (colega mentor) do novo colaborador
+   - Preparar plano de 90 dias
+   - Agendar reuniões de apresentação com a equipe
+
+3. PRIMEIRO DIA
+3.1. Recepção pelo RH (09h00):
+   - Tour pelas instalações
+   - Apresentação da cultura e valores da empresa
+   - Entrega do kit de boas-vindas (camiseta, caneca, caderno, caneta)
+   - Assinatura de documentos (contrato, NDA, política de segurança)
+
+3.2. Apresentação ao gestor (10h30):
+   - Discussão do plano de 90 dias
+   - Apresentação à equipe
+   - Definição das primeiras tarefas
+
+3.3. Setup técnico com TI (14h00):
+   - Configuração do notebook
+   - Instalação de ferramentas
+   - Treinamento de segurança da informação (30 min)
+
+4. PRIMEIRA SEMANA
+- Reuniões diárias com o buddy (30 min)
+- Treinamentos obrigatórios: Compliance, LGPD, Segurança no Trabalho
+- Acesso gradual aos projetos em andamento
+- Almoço de integração com a equipe na sexta-feira
+
+5. PRIMEIRO MÊS
+- Reunião semanal com o gestor para acompanhamento
+- Conclusão de todos os treinamentos obrigatórios
+- Primeira entrega supervisionada
+- Feedback informal do buddy ao gestor
+
+6. PERÍODO DE EXPERIÊNCIA (90 DIAS)
+- Avaliação formal ao final do 45º dia
+- Avaliação final ao 85º dia
+- Critérios de avaliação: adaptação cultural, competência técnica, trabalho em equipe, proatividade
+- Decisão de efetivação comunicada pelo gestor e RH juntos
+
+7. MÉTRICAS DE SUCESSO DO ONBOARDING
+- Tempo até primeira entrega autônoma: meta de 30 dias
+- Satisfação do novo colaborador (pesquisa NPS): meta > 8
+- Taxa de retenção pós-experiência: meta > 90%
+- Conclusão dos treinamentos obrigatórios: meta 100% em 30 dias
